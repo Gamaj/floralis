@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="floralis/1.png">
+
+    <!-- SEO Básico -->
+    <title>Arreglos Funerarios y Coronas Fúnebres en Bogotá | Floralis</title>
+    <meta name="description"
+        content="En Floralis encuentras coronas fúnebres y arreglos florales para condolencias en Bogotá. Conoce diseños, precios y pide el tuyo por WhatsApp.">
+
+    <!-- Open Graph (Redes Sociales) -->
+    <meta property="og:title" content="Arreglos Funerarios y Coronas Fúnebres en Bogotá | Floralis">
+    <meta property="og:description" content="Arreglos florales para condolencias y coronas fúnebres. Envíos únicamente en Bogotá. Pide por WhatsApp.">
+    <meta property="og:image" content="floralis/LOGO.jpg">
+    <meta property="og:type" content="website">
+
+    <!-- Estilos CSS Críticos -->
+    <style>
+        :root {
+            --primary: #10b981;
+            /* Verde esmeralda para conversión/ventas */
+            --primary-hover: #059669;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f3f4f6;
+            --white: #ffffff;
+            --border: #e5e7eb;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        .container {
+            max-width: 1800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .announcement-bar {
+            background: #08084f;
+            color: var(--white);
+            text-align: center;
+            padding: 9px 16px;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        /* Header */
+        header {
+            padding: 20px 0;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: center;
+            /* Centra horizontalmente el contenido */
+            align-items: center;
+            /* Centra verticalmente el contenido */
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 1.5rem;
+            text-decoration: none;
+            color: var(--text-dark);
+        }
+
+        /* Hero Breve (Contexto SEO) */
+        .hero {
+            padding: 40px 0;
+            text-align: center;
+            background: linear-gradient(to bottom, var(--bg-light), transparent);
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        .lead {
+            color: var(--text-light);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Grid de Productos */
+        .products-section {
+            padding: 50px 0;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        /* Tarjeta de Producto */
+        .product-card {
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s, box-shadow 0.2s;
+            background: var(--white);
+        }
+
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+        }
+
+        .img-wrapper {
+            background-color: #f9fafb;
+            position: relative;
+            padding-top: 100%;
+            /* Aspect Ratio 1:1 */
+            overflow: hidden;
+        }
+
+        .product-img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-image-link {
+            position: absolute;
+            inset: 0;
+            display: block;
+        }
+
+        .product-info {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .product-title {
+            font-size: 1.15rem;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .product-title a {
+            color: var(--text-dark);
+            text-decoration: none;
+        }
+
+        .product-title a:hover {
+            color: var(--primary);
+        }
+
+        .product-desc {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 15px;
+            flex-grow: 1;
+        }
+
+        .product-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: auto;
+        }
+
+        .price {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .btn-buy {
+            padding: 8px 16px;
+            background-color: var(--primary);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+
+        .btn-buy:hover {
+            background-color: var(--primary-hover);
+        }
+
+        .payments-section {
+            padding: 38px 0;
+            background: #fff;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+
+        .payments-section h2 {
+            font-size: 1.4rem;
+            margin-bottom: 6px;
+        }
+
+        .payments-lead {
+            color: var(--text-light);
+            margin-bottom: 22px;
+        }
+
+        .payment-methods {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: stretch;
+            justify-content: center;
+            gap: 14px;
+        }
+
+        .payment-method {
+            min-width: 190px;
+            min-height: 104px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 16px 20px;
+            background: #fff;
+            border: 1px solid #e8eaf0;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(31, 41, 55, 0.045);
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #475569;
+        }
+
+        .card-brands {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            height: 30px;
+        }
+
+        .visa-logo {
+            width: 54px;
+            height: 28px;
+        }
+
+        .mastercard-logo {
+            width: 42px;
+            height: 28px;
+        }
+
+        .nequi-logo,
+        .daviplata-logo,
+        .pse-logo {
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            letter-spacing: -0.055em;
+        }
+
+        .nequi-logo {
+            color: #200020;
+            font-size: 1.55rem;
+        }
+
+        .nequi-logo span { color: #da0081; }
+
+        .daviplata-logo {
+            color: #4a4a4a;
+            font-size: 1.3rem;
+            letter-spacing: -0.06em;
+        }
+
+        .daviplata-logo span { color: #dd141d; }
+
+        .pse-logo {
+            color: #0874b9;
+            font-size: 1.65rem;
+            font-style: italic;
+            letter-spacing: -0.08em;
+        }
+        /* Footer */
+        footer {
+            padding: 40px 0;
+            background: var(--text-dark);
+            color: var(--white);
+            text-align: center;
+            margin-top: 6px;
+        }
+
+        footer a {
+            color: #9ca3af;
+            text-decoration: none;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="announcement-bar" role="status">Envíos únicamente en Bogotá</div>
+
+    <header class="container">
+        <a href="/" class="logo-link" aria-label="Ir a la página de inicio de Floralis">
+            <img src="floralis/LOGO.jpg" alt="MiTienda Logo" class="logo-img" width="100" height="100"
+                fetchpriority="high">
+        </a>
+    </header>
+
+    <main>
+        <!-- Hero SEO contextual -->
+        <section class="hero">
+            <div class="container">
+                <h1>Arreglos funerarios y coronas fúnebres en Bogotá</h1>
+                <p class="lead">En Floralis elaboramos arreglos florales para condolencias y coronas fúnebres para acompañar con cariño y respeto durante ceremonias y velaciones. Explora nuestros diseños y precios; hacemos envíos únicamente en Bogotá. Escríbenos por WhatsApp para pedir.</p>
+            </div>
+        </section>
+
+        <!-- Catálogo Grid -->
+        <section class="products-section">
+            <div class="container">
+                <div class="products-grid">
+
+                    <!-- Producto 1 (Ejemplo base) -->
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <!-- Las primeras imágenes visibles pueden llevar fetchpriority="high", el resto loading="lazy" -->
+                            <img src="floralis/ADIOS.png" alt="Adios: arreglo con rosas blancas, anturios y follaje, que representa encomendar a una persona bajo la protección divina."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                Adios
+                            </h2>
+                            <p class="product-desc">Representa encomendar a una persona bajo la protección divina; elaborada con rosas blancas, anturios y follaje.</p>
+                            <div class="product-footer">
+                                <span class="price">$190.000</span>
+                                <a href="https://wa.me/floralis.group" class="btn-buy" rel="nofollow">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Producto 2 -->
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/Agradecida.png"
+                                alt="Agradecida: arreglo con rosas blancas y follaje, que representa lo puro y gratificante que fue en tu vida."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                Agradecida
+                            </h2>
+                            <p class="product-desc">Representa lo puro y gratificante que fue en tu vida; elaborada con rosas blancas y follaje.</p>
+                            <div class="product-footer">
+                                <span class="price">$320.000</span>
+                                <a href="https://wa.me/floralis.group" class="btn-buy" rel="nofollow">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/corazon.png" alt="Corazón: arreglo en forma de corazón con rosas blancas, lirios, follaje y flores blancas."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Corazón</a>
+                            </h2>
+                            <p class="product-desc">Representa el amor por ese ser querido; elaborado en forma de coraz&#243;n con rosas blancas, lirios, follaje y flores blancas.</p>
+                            <div class="product-footer">
+                                <span class="price">$190.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/descanso.png" alt="Descanso: arreglo con flores blancas, rosas rojas en el centro y follaje, para acompañar en momentos difíciles."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Descanso</a>
+                            </h2>
+                            <p class="product-desc">Representa acompa&#241;amiento en el dif&#237;cil momento; elaborado con flores blancas, rosas rojas en el centro y follaje.</p>
+                            <div class="product-footer">
+                                <span class="price">$210.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/profundida.png" alt="Profundidad: arreglo con flores blancas, rosas rojas en el centro y follaje."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Profundidad</a>
+                            </h2>
+                            <p class="product-desc">Representa lo que va m&#225;s all&#225; del entendimiento; elaborada con flores blancas, rosas rojas en el centro y follaje.</p>
+                            <div class="product-footer">
+                                <span class="price">$195.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/serenidad.png" alt="Serenidad: arreglo con rosas rojas, follaje y una media luna de flores blancas."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Serenidad</a>
+                            </h2>
+                            <p class="product-desc">Representa el equilibrio en medio de la dificultad; elaborada con rosas rojas, follaje y una media luna de flores blancas.</p>
+                            <div class="product-footer">
+                                <span class="price">$180.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/destello.png" alt="Destello: arreglo con flores blancas, follaje y rosas amarillas en el centro."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Destello</a>
+                            </h2>
+                            <p class="product-desc">Representa el resplandor de tu vida por la m&#237;a; elaborada con flores blancas, follaje y rosas amarillas en el centro.</p>
+                            <div class="product-footer">
+                                <span class="price">$215.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/sinfonia.png" alt="Sinfonía: arreglo con rosas blancas, follaje y flores blancas."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Sinfonía</a>
+                            </h2>
+                            <p class="product-desc">Representa la danza de la vida y lo ef&#237;mera que es; elaborada con rosas blancas, follaje y flores blancas.</p>
+                            <div class="product-footer">
+                                <span class="price">$190.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/ALAS-del-cielo.png" alt="Alas del cielo: arreglo con rosas rojas y follaje, con alas hechas de flores blancas."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Alas del cielo</a>
+                            </h2>
+                            <p class="product-desc">Representa la transformaci&#243;n; elaborada con rosas rojas y follaje, con las alas en flores blancas.</p>
+                            <div class="product-footer">
+                                <span class="price">$350.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/eterna.png" alt="Eterna: arreglo con rosas blancas, flores blancas y algunos acentos de color."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Eterna</a>
+                            </h2>
+                            <p class="product-desc">Representa la huella que ha dejado en la vida; elaborada con rosas blancas, flores blancas y algunos acentos de color.</p>
+                            <div class="product-footer">
+                                <span class="price">$210.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/suspiro.png" alt="Suspiro: arreglo con rosas blancas, follaje y flores blancas."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Suspiro</a>
+                            </h2>
+                            <p class="product-desc">Representa un puente invisible entre el cuerpo y lo divino; elaborada con rosas blancas, follaje y flores blancas.</p>
+                            <div class="product-footer">
+                                <span class="price">$220.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/alma.png" alt="Alma: arreglo con rosas rojas, follaje y flores blancas."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Alma</a>
+                            </h2>
+                            <p class="product-desc">Representa el ciclo de la vida; elaborada con rosas rojas, follaje y flores blancas.</p>
+                            <div class="product-footer">
+                                <span class="price">$210.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/tranquilidad.png" alt="Tranquilidad: corona con rosas blancas en tres partes, rodeadas de flores blancas y follaje."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Tranquilidad</a>
+                            </h2>
+                            <p class="product-desc">Representa calma y sosiego; elaborada con rosas blancas ubicadas en tres partes de la corona, rodeadas de flores blancas y algo de follaje.</p>
+                            <div class="product-footer">
+                                <span class="price">$195.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/brisa.png" alt="Brisa: arreglo con follaje, rosas blancas en el centro y flores blancas a un costado."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Brisa</a>
+                            </h2>
+                            <p class="product-desc">Representa ese viento suave y tranquilo; elaborada con follaje, rosas blancas en el centro y flores blancas a un costado.</p>
+                            <div class="product-footer">
+                                <span class="price">$180.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/luz.png" alt="Luz: arreglo con rosas blancas y amarillas, flores amarillas y blancas, y follaje verde."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Luz</a>
+                            </h2>
+                            <p class="product-desc">Representa gu&#237;a; elaborada con rosas blancas, rosas amarillas, flores amarillas y blancas, y follaje verde.</p>
+                            <div class="product-footer">
+                                <span class="price">$280.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/transcender.png" alt="Transcender: arreglo con flores amarillas, rosas amarillas y follaje."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Transcender</a>
+                            </h2>
+                            <p class="product-desc">Representa un coraz&#243;n lleno de agradecimiento por tu vida; elaborada con flores amarillas y rosas amarillas al final, con follaje.</p>
+                            <div class="product-footer">
+                                <span class="price">$220.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/camino.png" alt="Camino: arreglo con rosas rojas, rosas blancas, flores blancas y follaje."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Camino</a>
+                            </h2>
+                            <p class="product-desc">Representa transitar a otro espacio; elaborado con rosas rojas, rosas blancas, flores blancas y follaje.</p>
+                            <div class="product-footer">
+                                <span class="price">$210.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/nube.png" alt="Nube: arreglo con lirios, rosas blancas, flores blancas, follaje y eucalipto de monedas."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Nube</a>
+                            </h2>
+                            <p class="product-desc">Representa la suavidad, presencia y protecci&#243;n; elaborada con lirios, rosas blancas, flores blancas, follaje y eucalipto de monedas.</p>
+                            <div class="product-footer">
+                                <span class="price">$195.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/campo.png" alt="Campo: arreglo con flores de varios colores, tonos blancos y pasteles, y follaje."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Campo</a>
+                            </h2>
+                            <p class="product-desc">Representa un camino de colores; elaborado con flores de colores, predominando el blanco, combinado con tonos pasteles y follaje.</p>
+                            <div class="product-footer">
+                                <span class="price">$195.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/paz.png" alt="Paz: arreglo con rosas blancas en el centro, follaje sobresaliente y flores blancas."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Paz</a>
+                            </h2>
+                            <p class="product-desc">Representa la tranquilidad de soltar con amor; elaborada con rosas blancas en el centro, follaje sobresaliente y flores blancas.</p>
+                            <div class="product-footer">
+                                <span class="price">$210.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="img-wrapper">
+                            <img src="floralis/vuela.png" alt="Vuela: arreglo con rosas blancas, flores blancas y follaje."
+                                class="product-img" width="300" height="300" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h2 class="product-title">
+                                <a href="#">Vuela</a>
+                            </h2>
+                            <p class="product-desc">Representa la libertad de soltar desde el amor; elaborada con rosas blancas, flores blancas y follaje.</p>
+                            <div class="product-footer">
+                                <span class="price">$195.000</span>
+                                <a href="#" class="btn-buy">Comprar</a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Duplica el bloque <article> para añadir más productos -->
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <section class="payments-section" aria-labelledby="payments-title">
+        <div class="container">
+            <h2 id="payments-title">Recibimos todos los medios de pago</h2>
+            <p class="payments-lead">Paga con la opción que prefieras:</p>
+            <div class="payment-methods">
+                <div class="payment-method">
+                    <div class="card-brands" aria-label="Visa y Mastercard">
+                        <svg class="visa-logo" viewBox="0 0 60 32" role="img" aria-label="Visa"><text x="2" y="25" fill="#1434cb" font-family="Arial, sans-serif" font-size="25" font-style="italic" font-weight="700">VISA</text></svg>
+                        <svg class="mastercard-logo" viewBox="0 0 48 32" role="img" aria-label="Mastercard"><circle cx="18" cy="16" r="14" fill="#eb001b"/><circle cx="30" cy="16" r="14" fill="#f79e1b"/><path d="M24 5.35a14 14 0 0 1 0 21.3 14 14 0 0 1 0-21.3Z" fill="#ff5f00"/></svg>
+                    </div>
+                    <span>Tarjetas de crédito y débito</span>
+                </div>
+                <div class="payment-method">
+                    <div class="nequi-logo" role="img" aria-label="Nequi">nequi<span>.</span></div>
+                    <span>Nequi</span>
+                </div>
+                <div class="payment-method">
+                    <div class="daviplata-logo" role="img" aria-label="DaviPlata">Davi<span>Plata</span></div>
+                    <span>DaviPlata</span>
+                </div>
+                <div class="payment-method">
+                    <div class="pse-logo" role="img" aria-label="PSE">pse</div>
+                    <span>PSE</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Floralis. Todos los derechos reservados. | <a href="/privacidad">Aviso Legal</a></p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.btn-buy').forEach((button) => {
+            const card = button.closest('.product-card');
+            const name = card.querySelector('.product-title').textContent.trim();
+            const price = card.querySelector('.price').textContent.trim();
+            const message = `Hola, quiero comprar Corona ${name} por ${price}.`;
+            const whatsappUrl = `https://wa.me/floralis.group?text=${encodeURIComponent(message)}`;
+
+            [button, ...card.querySelectorAll('.product-title a')].forEach((link) => {
+                link.href = whatsappUrl;
+                link.target = '_blank';
+                link.rel = 'noopener noreferrer';
+            });
+
+            const image = card.querySelector('.product-img');
+            const imageLink = document.createElement('a');
+            imageLink.className = 'product-image-link';
+            imageLink.href = whatsappUrl;
+            imageLink.target = '_blank';
+            imageLink.rel = 'noopener noreferrer';
+            imageLink.setAttribute('aria-label', `Consultar por Corona ${name} en WhatsApp`);
+            image.parentNode.insertBefore(imageLink, image);
+            imageLink.appendChild(image);
+        });
+    </script>
+</body>
+
+</html>
